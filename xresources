@@ -1,0 +1,6 @@
+XTerm*background: black
+XTerm*foreground: green
+XTerm*eightBitInput: false
+XTerm*geometry: 132x49
+XTerm*scrollTtyOutput: true
+XTerm*eightBitInput: false

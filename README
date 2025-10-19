@@ -1,0 +1,68 @@
+wae's zshrc
+<wae@vsdev.org>
+
+Revision 9.0.0.1
+
+Active since 2008 and it won't stop anytime soon
+
+Most useful with a recent zsh on a recent system.  Debian 6.0.x and Mac OS
+10.7.x work great.  10.6 and 10.5 probably also work, but the zsh in 10.4 is
+too damn old.  Most recent Linuxes should work; I've used this one on Gentoo,
+Ubuntu, Fedora, and of course Debian.  It may also work on Cygwin, but I don't
+go to great lengths to customize my Cygwin environment.  More exotic Unixen
+may or may not encounter issues; if you do, please email me at the above
+inbox so I can ponder what to do -- I never know when I may need to use a
+Solaris or HP-UX box.  I used to have a few token Solaris customizations in
+this file when UT still had some to use.  (If only I had gotten one... to run
+Linux for SPARC on, of course!)
+
+Licensed under the WTFPL, see http://sam.zoy.org/wtfpl/COPYING for particulars
+
+You get some nifty commands with this one.  The following work across
+all Linux systems based on Debian and Fedora:
+* pkgadd: adds a software package.
+* pkgrm: removes a software package.
+* pkgfind: looks for a software package.
+* pkginfo: gets info on a software package.
+* pkgupdate: on Debian-based systems, updates the package list; on Fedora-
+  based ones, updates the system.
+* up2date: Already present on Fedora systems; on Debian-based systems,
+  upgrades all packages marked as needing an upgrade.
+
+There are also some neat aliases for all systems:
+* 'vi' is aliased to 'mg' becausee I'm weaning myself off vi-like editors
+  for all but the most basic editing tasks, and \vi still gets you standard
+  vi/vim (nvi being my vi-like editor of choice)
+* 'kill -9' is aliased to 'slay' for those nettlesome processes (useful if
+  you hack C!)
+* 'rm -rf' is aliased to 'nuke' for those nettlesome files (goes great with
+  'srm' on Macs)
+* 'ed' is aliased to 'ed -p ed:' because it needs a prompt.
+* 'clear' is aliased to 'c' for lazy people and 'cls' for Wintendo migrants.
+* 'ls' is aliased to 'dir' for Wintendo migrants.
+
+I've also included a burgeoning package of utilities, all liicensed under the
+WTFPL, that you can use.  They're in the zsh directory of the Subversion working
+copy.
+
+* purge-backups: Ever find files like README~ and foo.c~ after a long editing
+  session in mg or vim or emacs?  Of course you do; you probably haven't
+  disabled those editors' propensity to create such files.  That's why this
+  script is here: you can purge old backups this way.
+* Watch this space
+
+If you're smart, you install GNU utilities on Mac OS X, and I had started to
+alias to those in this rc.  seq/gseq is the only one I did, because Macs lack
+seq and I needed it for something.  I assume you use MacPorts, because
+frankly, why wouldn't you use MacPorts?
+
+Oh, and the titlebar of xterm and rxvt gives the active user name, hostname,
+pty, and pwd, which is nice.
+
+This zshrc saves 10,000 history entries which is plenty for my needs -- I
+seem to always be trawling around for a command and "history 1 | grep foo"
+or so seems to work great for that.  I also store 10,000 history entries
+on disk.
+
+Finally, I set up a bunch of options, each tersely described in the zshrc
+proper.
